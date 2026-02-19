@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAF-IAST | Pak-Austria Fachhochschule</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-crest">
+          <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/09/logo.png"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+               alt="PAF-IAST Logo" class="logo-img">
+          <div class="logo-fallback">PA</div>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">PAF-IAST</span>
+          <span class="logo-sub">Pak-Austria Fachhochschule</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-item active">Home</a></li>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#academics" class="nav-item">Academics</a></li>
+        <li><a href="#research" class="nav-item">Research</a></li>
+        <li><a href="#campus" class="nav-item">Campus</a></li>
+        <li><a href="#innovation" class="nav-item">Innovation</a></li>
+        <li><a href="#contact" class="nav-item">Contact</a></li>
+        <li><a href="#admissions" class="nav-item nav-cta">Apply Now</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ PAGE 1: HOME ═══════════════════════════ -->
+  <section id="home">
+    <!-- Hero Slider -->
+    <div class="hero-slider">
+      <div class="slide active" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pak-Austria_Fachhochschule%2C_the_main_building.jpg/1280px-Pak-Austria_Fachhochschule%2C_the_main_building.jpg')"></div>
+      <div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg/1280px-Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg')"></div>
+      <div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/PAF-IAST_Haripur_campus.jpg/1280px-PAF-IAST_Haripur_campus.jpg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Pakistan's First Foreign Engineering University
+      </div>
+      <h1 class="hero-title">
+        Shaping Tomorrow's<br>
+        <em class="hero-em">Innovators &</em><br>
+        Technology Leaders
+      </h1>
+      <p class="hero-desc">
+        Pak-Austria Fachhochschule — where Austrian excellence meets Pakistani ambition. A world-class institute in Haripur, KPK, built on international collaboration with Austria, China & UK.
+      </p>
+      <div class="hero-buttons">
+        <a href="#admissions" class="btn btn-gold">Apply for Admission</a>
+        <a href="#about" class="btn btn-ghost">Explore Institute <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-num">70+</span><span class="hstat-lbl">PhD Faculty</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">4206</span><span class="hstat-lbl">Students</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">132</span><span class="hstat-lbl">International</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-num">484</span><span class="hstat-lbl">Alumni</span></div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+      <button class="sl-dot active" data-slide="0"></button>
+      <button class="sl-dot" data-slide="1"></button>
+      <button class="sl-dot" data-slide="2"></button>
+    </div>
+
+    <!-- News Ticker -->
+    <div class="ticker-bar">
+      <div class="ticker-label"><i class="fas fa-bullhorn"></i> Updates</div>
+      <div class="ticker-wrap">
+        <div class="ticker-track">
+          <span>📢 Admissions Open Fall 2025 — Apply Now at admissions.paf-iast.edu.pk</span>
+          <span>🏆 PAF-IAST recognized by HEC as a Chartered University of Khyber Pakhtunkhwa</span>
+          <span>🌍 UK Higher Education Delegation visits PAF-IAST for international collaboration 2024</span>
+          <span>💡 Innovation Technology Park — $10 Million allocated for Research & Technology</span>
+          <span>🤝 Joint BS Mechanical Engineering Technology launched with Chengdu University, China</span>
+          <span>🎓 Scholarships Available: HEC Merit-Based, Need-Based & EHSAAS Programs</span>
+          <span>📢 Admissions Open Fall 2025 — Apply Now at admissions.paf-iast.edu.pk</span>
+          <span>🏆 PAF-IAST recognized by HEC as a Chartered University of Khyber Pakhtunkhwa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 2: ABOUT ═══════════════════════════ -->
+  <section id="about" class="section-white">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-images reveal-left">
+          <div class="img-main-wrap">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pak-Austria_Fachhochschule%2C_the_main_building.jpg/800px-Pak-Austria_Fachhochschule%2C_the_main_building.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=800&q=80'"
+              alt="PAF-IAST Main Building" class="img-main" />
+            <div class="img-badge-card">
+              <span class="ibc-year">2019</span>
+              <span class="ibc-label">Year Established</span>
+            </div>
+          </div>
+          <div class="img-secondary-wrap">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg/600px-Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg"
+              onerror="this.src='https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80'"
+              alt="PAF-IAST Academic Block" class="img-secondary" />
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <span class="eyebrow">About the Institute</span>
+          <h2 class="section-title">Pakistan's First <span class="text-gold">Foreign Engineering</span> University</h2>
+          <p class="about-text">
+            Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST) is a landmark public university in Mang, Haripur, Khyber Pakhtunkhwa — approximately 40 miles from Islamabad. It is modeled on the prestigious Austrian Fachhochschule system and inaugurated by Prime Minister Imran Khan on 17 September 2020.
+          </p>
+          <p class="about-text">
+            Three Austrian and five Chinese universities are part of the collaboration. The institute focuses on AI, railway engineering, nanotechnology, mineral resources, and agricultural technologies — bridging academia with industry through mandatory internships and real-world research.
+          </p>
+
+          <div class="about-features">
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-handshake"></i></div>
+              <div><strong>Austria & China Partnership</strong><br><small>3 Austrian + 5 Chinese Universities</small></div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-certificate"></i></div>
+              <div><strong>HEC Chartered</strong><br><small>Govt. of Khyber Pakhtunkhwa</small></div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-briefcase"></i></div>
+              <div><strong>Industry Internships</strong><br><small>Every semester, every student</small></div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-flask"></i></div>
+              <div><strong>Innovation Technology Park</strong><br><small>BIC, STZ & ORIC on campus</small></div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-globe"></i></div>
+              <div><strong>UK Collaboration 2024</strong><br><small>Transnational academic partnership</small></div>
+            </div>
+            <div class="af-item">
+              <div class="af-icon"><i class="fas fa-mountain"></i></div>
+              <div><strong>Green Campus Lake</strong><br><small>Natural lake in the centre of campus</small></div>
+            </div>
+          </div>
+
+          <a href="#academics" class="btn btn-navy">Explore Programs <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 3: ACADEMICS ═══════════════════════════ -->
+  <section id="academics" class="section-dark">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow eyebrow-light">Academic Programs</span>
+        <h2 class="section-title white">World-Class Degree <span class="text-gold">Programs</span></h2>
+        <p class="section-desc light">Undergraduate, graduate, and postgraduate programs designed with Austrian precision and global industry relevance.</p>
+      </div>
+
+      <div class="programs-grid">
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" alt="Artificial Intelligence" class="prog-img" />
+            <div class="prog-level-badge">BS · MS · PhD</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-robot"></i></div>
+            <h3 class="prog-name">Artificial Intelligence</h3>
+            <p class="prog-desc">Sino-Pak Center for AI — machine learning, deep learning, computer vision, and intelligent systems.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>2 Yrs MS</span><span>PhD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80" alt="Mechanical Engineering" class="prog-img" />
+            <div class="prog-level-badge">BS · MS</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-cogs"></i></div>
+            <h3 class="prog-name">Mechanical Engineering Technology</h3>
+            <p class="prog-desc">Joint programme with Chengdu University China — 2 years PAF-IAST + 2 years Chengdu.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>Joint China</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=600&q=80" alt="Railway Engineering" class="prog-img" />
+            <div class="prog-level-badge">BS · MS</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-train"></i></div>
+            <h3 class="prog-name">Transportation & Railway Engineering</h3>
+            <p class="prog-desc">Pakistan's first dedicated railway engineering program — Austrian expertise in high-speed rail and transport.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>2 Yrs MS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=600&q=80" alt="Nanotechnology" class="prog-img" />
+            <div class="prog-level-badge">BS · MS · PhD</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-atom"></i></div>
+            <h3 class="prog-name">Nanotechnology</h3>
+            <p class="prog-desc">Advanced materials, nanofabrication, and nano-electronics — Center for Advanced Materials & Nanotechnology.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>Research</span><span>PhD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=600&q=80" alt="Mineral Engineering" class="prog-img" />
+            <div class="prog-level-badge">BS · MS</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-gem"></i></div>
+            <h3 class="prog-name">Mineral Resource Engineering</h3>
+            <p class="prog-desc">Harness Pakistan's vast mineral wealth through modern geological survey and sustainable resource management.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>2 Yrs MS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-card reveal">
+          <div class="prog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=80" alt="Agriculture Technology" class="prog-img" />
+            <div class="prog-level-badge">BS · MS</div>
+          </div>
+          <div class="prog-body">
+            <div class="prog-icon"><i class="fas fa-seedling"></i></div>
+            <h3 class="prog-name">Agriculture & Food Technologies</h3>
+            <p class="prog-desc">Modern agri-tech, precision farming, food processing and safety engineering — for Pakistan's food security.</p>
+            <div class="prog-tags">
+              <span>4 Yrs BS</span><span>Applied</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 4: RESEARCH ═══════════════════════════ -->
+  <section id="research" class="section-light">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow">Research & Innovation</span>
+        <h2 class="section-title">Centers of <span class="text-gold">Excellence</span></h2>
+        <p class="section-desc">World-class research centers driving breakthrough discoveries, international collaborations, and industry-ready innovations.</p>
+      </div>
+
+      <div class="research-grid">
+        <div class="research-card reveal" data-color="#c8902a">
+          <div class="rc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=700&q=80" alt="AI Research" class="rc-img"/>
+            <div class="rc-overlay">
+              <span><i class="fas fa-robot"></i></span>
+            </div>
+          </div>
+          <div class="rc-body">
+            <h3 class="rc-title">Sino-Pak Center for Artificial Intelligence</h3>
+            <p class="rc-text">A flagship research center in collaboration with Chinese universities — machine learning, NLP, computer vision, and AI applications for industry and governance.</p>
+            <div class="rc-tags">
+              <span>Machine Learning</span><span>NLP</span><span>Computer Vision</span><span>Data Science</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-card reveal" data-color="#1a3a6b">
+          <div class="rc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1628595351029-c2bf17511435?w=700&q=80" alt="Nanotechnology" class="rc-img"/>
+            <div class="rc-overlay">
+              <span><i class="fas fa-atom"></i></span>
+            </div>
+          </div>
+          <div class="rc-body">
+            <h3 class="rc-title">Center for Advanced Materials & Nanotechnology</h3>
+            <p class="rc-text">Internationally acclaimed research in materials science, nanofabrication, nano-electronics, and smart materials — enabling joint patents with Austrian and Chinese collaborators.</p>
+            <div class="rc-tags">
+              <span>Nanomaterials</span><span>Smart Materials</span><span>Quantum Devices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-card reveal" data-color="#1e7a4e">
+          <div class="rc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=700&q=80" alt="Agriculture Tech" class="rc-img"/>
+            <div class="rc-overlay">
+              <span><i class="fas fa-seedling"></i></span>
+            </div>
+          </div>
+          <div class="rc-body">
+            <h3 class="rc-title">Agriculture & Food Technology Center</h3>
+            <p class="rc-text">Precision agriculture, smart farming IoT, food processing innovation, and post-harvest technologies — contributing to Pakistan's food security and agricultural modernization.</p>
+            <div class="rc-tags">
+              <span>Precision Farming</span><span>IoT in AgTech</span><span>Food Safety</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="research-card reveal" data-color="#7b1a1a">
+          <div class="rc-img-wrap">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=700&q=80" alt="Railway Research" class="rc-img"/>
+            <div class="rc-overlay">
+              <span><i class="fas fa-train"></i></span>
+            </div>
+          </div>
+          <div class="rc-body">
+            <h3 class="rc-title">Transportation Engineering Research Lab</h3>
+            <p class="rc-text">Pakistan's only dedicated railway engineering research facility — working on high-speed rail feasibility, CPEC transport infrastructure, and smart mobility solutions.</p>
+            <div class="rc-tags">
+              <span>Railway Systems</span><span>CPEC</span><span>Smart Mobility</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Research Stats Banner -->
+      <div class="research-banner reveal">
+        <div class="rb-stat">
+          <span class="rb-num">$10M</span>
+          <span class="rb-lbl">Research Funding Allocated</span>
+        </div>
+        <div class="rb-divider"></div>
+        <div class="rb-stat">
+          <span class="rb-num">$50K</span>
+          <span class="rb-lbl">Avg. Grant Per Faculty</span>
+        </div>
+        <div class="rb-divider"></div>
+        <div class="rb-stat">
+          <span class="rb-num">8+</span>
+          <span class="rb-lbl">Partner Universities</span>
+        </div>
+        <div class="rb-divider"></div>
+        <div class="rb-stat">
+          <span class="rb-num">100+</span>
+          <span class="rb-lbl">Research Publications</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 5: CAMPUS ═══════════════════════════ -->
+  <section id="campus" class="section-white">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow">Our Campus</span>
+        <h2 class="section-title">A <span class="text-gold">Green & Smart</span> Campus</h2>
+        <p class="section-desc">Nestled in the scenic hills of Haripur with a natural lake at its heart — a purpose-built campus offering state-of-the-art facilities.</p>
+      </div>
+
+      <!-- Main Gallery -->
+      <div class="campus-gallery reveal">
+        <div class="gal-hero">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pak-Austria_Fachhochschule%2C_the_main_building.jpg/1200px-Pak-Austria_Fachhochschule%2C_the_main_building.jpg"
+               onerror="this.src='https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=1200&q=80'"
+               alt="PAF-IAST Main Campus" class="gal-img" />
+          <div class="gal-caption">Main Academic Complex — PAF-IAST, Haripur</div>
+        </div>
+        <div class="gal-side">
+          <div class="gal-item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg/600px-Pak-Austria_Fachhochschule%2C_Haripur%2C_academic_block.jpg"
+                 onerror="this.src='https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&q=80'"
+                 alt="Academic Block" class="gal-img" />
+            <div class="gal-caption-sm">Academic Block</div>
+          </div>
+          <div class="gal-item">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Research Lab" class="gal-img" />
+            <div class="gal-caption-sm">Research Labs</div>
+          </div>
+          <div class="gal-item">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&q=80" alt="Central Library" class="gal-img" />
+            <div class="gal-caption-sm">Central Library</div>
+          </div>
+          <div class="gal-item">
+            <img src="https://images.unsplash.com/photo-1574085733277-851d9d856a3a?w=600&q=80" alt="Green Campus Lake" class="gal-img" />
+            <div class="gal-caption-sm">Natural Campus Lake</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Campus Feature Cards -->
+      <div class="campus-features">
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h4>Smart Classrooms</h4>
+          <p>Interactive AV technology, smart boards and digital resources for immersive learning.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-microscope"></i></div>
+          <h4>Advanced Laboratories</h4>
+          <p>State-of-the-art labs with latest instrumentation for hands-on research.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-server"></i></div>
+          <h4>HPC Data Centre</h4>
+          <p>High-performance computing centre supporting AI research and big data analytics.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-wifi"></i></div>
+          <h4>Campus-Wide Wi-Fi</h4>
+          <p>Full campus connectivity including hostels, labs, auditoriums and outdoor spaces.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-home"></i></div>
+          <h4>Student Hostels</h4>
+          <p>Comfortable residential facilities for both male and female students on campus.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-futbol"></i></div>
+          <h4>Sports Facilities</h4>
+          <p>Cricket & football grounds, badminton & volleyball courts, jogging tracks.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-book-open"></i></div>
+          <h4>Library & Cubicles</h4>
+          <p>Standard library with cubicles for individual study and group discussions.</p>
+        </div>
+        <div class="cf-card reveal">
+          <div class="cf-icon"><i class="fas fa-leaf"></i></div>
+          <h4>Natural Lake Campus</h4>
+          <p>Unique naturally formed lake in the centre of the mountainous green campus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 6: ADMISSIONS ═══════════════════════════ -->
+  <section id="admissions" class="section-dark">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow eyebrow-light">Admissions 2025</span>
+        <h2 class="section-title white">Your Journey Starts <span class="text-gold">Here</span></h2>
+        <p class="section-desc light">Merit-based admissions are open for Bachelors and Masters programs. Scholarships available for deserving candidates.</p>
+      </div>
+
+      <div class="admissions-layout">
+        <!-- Steps -->
+        <div class="adm-steps reveal-left">
+          <h3 class="adm-steps-title">Application Process</h3>
+          <div class="adm-step">
+            <div class="step-num">1</div>
+            <div class="step-line"></div>
+            <div class="step-body">
+              <h4>Check Eligibility</h4>
+              <p>FSc Pre-Engineering with 60%+ for Engineering programs. FSc Pre-Engineering/ICS with 50%+ for Science.</p>
+            </div>
+          </div>
+          <div class="adm-step">
+            <div class="step-num">2</div>
+            <div class="step-line"></div>
+            <div class="step-body">
+              <h4>Submit Online Application</h4>
+              <p>Complete the application at <strong>admissions.paf-iast.edu.pk</strong> and upload all required documents.</p>
+            </div>
+          </div>
+          <div class="adm-step">
+            <div class="step-num">3</div>
+            <div class="step-line"></div>
+            <div class="step-body">
+              <h4>Entry Test / Merit List</h4>
+              <p>Admissions are merit-based. Entry test results and merit lists published on the official website.</p>
+            </div>
+          </div>
+          <div class="adm-step">
+            <div class="step-num">4</div>
+            <div class="step-line"></div>
+            <div class="step-body">
+              <h4>Enrollment & Fee Submission</h4>
+              <p>Submit fee, apply for scholarships, attend orientation week, and begin your academic journey.</p>
+            </div>
+          </div>
+          <div class="adm-step last">
+            <div class="step-num">5</div>
+            <div class="step-body">
+              <h4>Begin Your Journey</h4>
+              <p>Welcome to PAF-IAST! Access labs, start internship preparations from semester one.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Requirements + Scholarship -->
+        <div class="adm-requirements reveal-right">
+          <div class="req-card">
+            <h3 class="req-title"><i class="fas fa-clipboard-list"></i> Eligibility Requirements</h3>
+            <ul class="req-list">
+              <li><i class="fas fa-check-circle"></i> FSc Pre-Engineering with minimum 60% marks (Engineering programs)</li>
+              <li><i class="fas fa-check-circle"></i> FSc Pre-Engineering or ICS with minimum 50% (Science programs)</li>
+              <li><i class="fas fa-check-circle"></i> Pakistani nationals and international students are eligible</li>
+              <li><i class="fas fa-check-circle"></i> Valid CNIC / Form-B and academic transcripts required</li>
+              <li><i class="fas fa-check-circle"></i> PAF-IAST Entry Test (where applicable per program)</li>
+              <li><i class="fas fa-check-circle"></i> Character certificate from previous institution</li>
+            </ul>
+          </div>
+
+          <div class="scholarship-card">
+            <h3 class="sch-title"><i class="fas fa-graduation-cap"></i> Available Scholarships</h3>
+            <ul class="sch-list">
+              <li><i class="fas fa-star"></i> HEC Merit-Based Scholarships</li>
+              <li><i class="fas fa-star"></i> HEC Need-Based Scholarships</li>
+              <li><i class="fas fa-star"></i> EHSAAS Scholarship Program</li>
+              <li><i class="fas fa-star"></i> PAF-IAST Internal Scholarships</li>
+              <li><i class="fas fa-star"></i> Austrian & Chinese Partner Scholarships</li>
+            </ul>
+            <a href="https://admissions.paf-iast.edu.pk" target="_blank" class="btn btn-gold btn-full">Apply Now — Admissions Open <i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PAGE 7: INNOVATION + CONTACT ═══════════════════════════ -->
+  <section id="innovation" class="section-light">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow">Innovation Ecosystem</span>
+        <h2 class="section-title">Technology Park & <span class="text-gold">Startup Hub</span></h2>
+        <p class="section-desc">A purpose-built ecosystem comprising BIC, STZ, and ORIC — backed by $10 million in dedicated funding for research and entrepreneurship.</p>
+      </div>
+
+      <div class="innovation-grid">
+        <div class="inno-content reveal-left">
+          <div class="inno-cards">
+            <div class="inno-card">
+              <div class="inno-icon"><i class="fas fa-building"></i></div>
+              <div>
+                <h4>Business Incubation Center (BIC)</h4>
+                <p>Mentorship, co-working space, and seed funding for student & faculty startups.</p>
+              </div>
+            </div>
+            <div class="inno-card">
+              <div class="inno-icon"><i class="fas fa-bolt"></i></div>
+              <div>
+                <h4>Special Technology Zone (STZ)</h4>
+                <p>Tax-exempt zone attracting tech companies and industry R&D partnerships.</p>
+              </div>
+            </div>
+            <div class="inno-card">
+              <div class="inno-icon"><i class="fas fa-chart-line"></i></div>
+              <div>
+                <h4>ORIC</h4>
+                <p>Office of Research, Innovation & Commercialization — patent filing and technology transfer.</p>
+              </div>
+            </div>
+            <div class="inno-card">
+              <div class="inno-icon"><i class="fas fa-globe-asia"></i></div>
+              <div>
+                <h4>International Collaborations</h4>
+                <p>Joint ventures with Austrian, Chinese and UK universities for global research projects.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="inno-img-block reveal-right">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&q=80"
+               alt="Innovation Park" class="inno-img" />
+          <div class="inno-grant-badge">
+            <span class="igb-amount">$50K</span>
+            <span class="igb-text">Avg. Research Grant<br>Per Faculty Member</span>
+          </div>
+          <div class="inno-partnerships">
+            <div class="ip-item"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Flag_of_Pakistan.svg/60px-Flag_of_Pakistan.svg.png" alt="Pakistan" /><span>Pakistan</span></div>
+            <div class="ip-sep">✦</div>
+            <div class="ip-item"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/60px-Flag_of_Austria.svg.png" alt="Austria" /><span>Austria</span></div>
+            <div class="ip-sep">✦</div>
+            <div class="ip-item"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/60px-Flag_of_the_People%27s_Republic_of_China.svg.png" alt="China" /><span>China</span></div>
+            <div class="ip-sep">✦</div>
+            <div class="ip-item"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flag_of_the_United_Kingdom.svg/60px-Flag_of_the_United_Kingdom.svg.png" alt="UK" /><span>UK</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact" class="section-white">
+    <div class="container">
+      <div class="section-header center reveal">
+        <span class="eyebrow">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="text-gold">PAF-IAST</span></h2>
+        <p class="section-desc">Have questions about admissions, programs, or research? Our team is ready to help.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info + Map -->
+        <div class="contact-info reveal-left">
+          <div class="ci-cards">
+            <div class="ci-card">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Campus Address</h4>
+                <p>Khanpur Road, Mang, Haripur,<br>Khyber Pakhtunkhwa, Pakistan</p>
+              </div>
+            </div>
+            <div class="ci-card">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Phone Exchange</h4>
+                <p>+92-995-645112 to 18</p>
+              </div>
+            </div>
+            <div class="ci-card">
+              <div class="ci-icon"><i class="fas fa-fax"></i></div>
+              <div>
+                <h4>Fax</h4>
+                <p>+92-995-645117</p>
+              </div>
+            </div>
+            <div class="ci-card">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p>info@paf-iast.edu.pk</p>
+              </div>
+            </div>
+            <div class="ci-card">
+              <div class="ci-icon"><i class="fas fa-globe"></i></div>
+              <div>
+                <h4>Website</h4>
+                <p>www.paf-iast.edu.pk</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13245.041886248497!2d72.9179687!3d33.9086952!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0xecea542d8a6b1d0a!2sPak-Austria+Fachhochschule+Institute+of+Applied+Sciences+and+Technology!5e0!3m2!1sen!2s!4v1635920497016!5m2!1sen!2s"
+              width="100%" height="260"
+              style="border:0; border-radius:12px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal-right">
+          <h3 class="cf-heading">Send Us a Message</h3>
+          <p class="cf-sub">We'll respond within 24–48 business hours.</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="Ahmad" required />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Khan" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+92 300 0000000" />
+            </div>
+            <div class="form-group">
+              <label>Inquiry Type</label>
+              <select required>
+                <option value="">Select inquiry type</option>
+                <option>Admissions Inquiry</option>
+                <option>Program Information</option>
+                <option>Scholarship Information</option>
+                <option>Research Collaboration</option>
+                <option>Faculty / HR</option>
+                <option>General Inquiry</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Your Message</label>
+              <textarea placeholder="Type your message here..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! We'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img src="https://paf-iast.edu.pk/wp-content/uploads/2021/09/logo.png"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+                   alt="PAF-IAST" class="footer-logo-img">
+              <div class="footer-logo-fallback">PA</div>
+              <div>
+                <div class="fl-name">PAF-IAST</div>
+                <div class="fl-sub">Pak-Austria Fachhochschule</div>
+              </div>
+            </div>
+            <p class="footer-about">Pakistan's first foreign engineering university — a joint initiative of KPK Government, Austrian and Chinese universities, committed to transforming applied sciences education since 2019.</p>
+            <div class="footer-socials">
+              <a href="https://www.facebook.com/PAFIAST/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://twitter.com/pafiast" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+              <a href="https://www.instagram.com/pafiast/" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+              <a href="https://pk.linkedin.com/school/paf-iast/" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://www.youtube.com/@PAF-IAST" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="fc-title">Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="#about"><i class="fas fa-chevron-right"></i> About Institute</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Academic Programs</a></li>
+              <li><a href="#research"><i class="fas fa-chevron-right"></i> Research Centers</a></li>
+              <li><a href="#campus"><i class="fas fa-chevron-right"></i> Campus Life</a></li>
+              <li><a href="#innovation"><i class="fas fa-chevron-right"></i> Innovation Park</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="fc-title">Programs</h4>
+            <ul>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Artificial Intelligence</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Nanotechnology</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Railway Engineering</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Mechanical Engineering</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Agriculture Technology</a></li>
+              <li><a href="#academics"><i class="fas fa-chevron-right"></i> Mineral Resource Eng.</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="fc-title">Contact</h4>
+            <ul class="footer-contact-list">
+              <li><i class="fas fa-map-marker-alt"></i> Mang, Haripur, Khyber Pakhtunkhwa</li>
+              <li><i class="fas fa-phone"></i> +92-995-645112 to 18</li>
+              <li><i class="fas fa-envelope"></i> info@paf-iast.edu.pk</li>
+              <li><i class="fas fa-globe"></i> www.paf-iast.edu.pk</li>
+            </ul>
+            <div class="footer-hec">
+              <span>🏛️</span>
+              <small>Chartered by Government of<br>Khyber Pakhtunkhwa & HEC Recognized</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 <span>PAF-IAST</span> — Pak-Austria Fachhochschule: Institute of Applied Sciences & Technology, Haripur. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
